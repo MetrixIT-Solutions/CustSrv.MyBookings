@@ -1,0 +1,43 @@
+{
+    "appName": "IndiFly365 - Customers flights bookings history API service",
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mySalt": "86cf75841318f5137097f2157d9a9ea5",
+    "mySaltLen": 32,
+    "myCity": "Hyderabad",
+    "myState": "Telangana",
+    "myCountry": "India",
+
+    "logName": "INF365MyBookingsLogger",
+    "logFilesPath": "logs/inf365mybookings.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSessionExpireType": "days",
+    "mobSessionExpire": 90,
+    "webSessionExpireType": "days",
+    "webSessionExpire": 3,
+    "otpSessionExpireType": "minutes",
+    "otpSessionExpire": 10,
+    "itServeSessionExpireType": "minutes",
+    "itServeSessionExpire": 180,
+
+    "pgcPercent": 3,
+
+    "collBookingPayments": "booking_payments",
+    "collBookingPaymentsDel": "booking_payments_dlt",
+    "collBookingPaymentsExprd": "booking_payments_exprd",
+    "collCustsItineraryData" : "custs_itinerary_data",
+    "collEmployerPayments": "employer_payments",
+    "collFlightsBookings": "flights_bookings",
+    "collFlightsBookingsCanceled": "flights_bookings_canceled",
+    "collFlightsBookingsClsd": "flights_bookings_clsd",
+    "collFlightsBookingsFld": "flights_bookings_failed",
+    "collGdsFlightsBookings": "gds_flights_bookings",
+    "collGdsFlightsBookingsCancelled": "gds_flights_bookings_cancelled",
+    "collGdsFlightsBookingsCancelledClsd": "gds_flights_bookings_cancelled_clsd",
+    "collGdsFlightsBookingsClsd": "gds_flights_bookings_clsd",
+    "collGdsFlightsTickets": "gds_flights_tickets",
+    "collGdsFlightsTicketsClsd": "gds_flights_tickets_clsd",
+    "collGdsFlightsTicketsVoid": "gds_flights_tickets_void",
+    "collGdsFlightsTicketsVoidClsd": "gds_flights_tickets_void"
+}

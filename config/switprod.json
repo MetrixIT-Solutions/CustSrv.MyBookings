@@ -1,0 +1,24 @@
+{
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mongoDBConnection": "mongodb://localhost:8117/inf36510709_mybookings",
+
+    "fromMail": "noreply@indifly365.com",
+    "fromMailPswd": "abkmsyisacbldoum",
+    "mailServerHost": "smtp.gmail.com",
+    "mailServerPort": 587,
+    "paymentsMail": "accounts@indifly365.com",
+    "jwtSecretKey": "INF365!&J*$D@^N-SACust|Prod",
+    "criptoEncryptKey": "A22!&J*$D@^N|INFY#Flgt#AK17|Prod",
+    "dbCriptoEncrypt": "A22!&J*$D@^N|INFDB#Flgt#K17|Prod",
+
+    "tripjackHeaders": {"apikey": "4121601034e438-5de2-477f-990f-2a5e71db3f89", "Content-Type": "application/json"},
+    "emplyrPaymentSendLinkAPI": "https://infapisrch.skillworksit.com/flightscout/inf365/custs/flights/booking/employer/link",
+    "infFBPaymentStatusAPI": "https://infapisrch.skillworksit.com/flightscout/inf365/custs/flight/book/paymentstatus",
+    "infFBOrderTicketAPI": "https://infapisrch.skillworksit.com/flightscout/inf365/custs/flight/book/orderticket",
+
+    "apiDomain": "https://infapi.skillworksit.com/mybookings/",
+    "apiUserDomain": "https://infapi.skillworksit.com/users/",
+    "uiDomain": "https://indifly365.com/#/",
+    "payUrl": "https://indifly365.com/#/employer/payment/",
+    "ailPathDomain": "https://indifly365.com"
+}
